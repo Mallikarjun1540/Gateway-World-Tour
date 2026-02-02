@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tour | About</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+
+  <!-- -------------------------------------------- -->
+
+
+  <!-- -------------------------------------------- -->
+
+
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+
+    </a>
+    <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about" id="id">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <br><br>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8">
+        <h4 style="font-weight: bold; font-family: Georgia, 'Times New Roman', Times, serif;"> About "<span
+            class="text-danger">GATEWAY</span><span style="color: rgb(11, 11, 221);"> WORLD</span> <span
+            class="text-danger">TOUR</span>"</h4>
+        <br>
+        <p><b>Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!</b> <br><br>
+
+          At Gateway World Tour, we believe that travel is not just about visiting new places;
+          it's about embarking on transformative journeys that enrich your soul, broaden your horizons,
+          and create lifelong memories. We are here to be your trusted companion, guiding you through
+          the world's most captivating destinations and curating exceptional travel experiences tailored to your unique
+          desires.</p>
+        <p><b>Why choose Gateway World Tour?</b><br>
+        <ol>
+          <li><b>Unparalleled Expertise:</b> With years of experience in the travel industry, our team of
+            passionate experts has explored every corner of the globe. We possess in-depth knowledge
+            of each destination's hidden gems, local cultures, and must-see attractions, ensuring that
+            your journey is authentic and immersive.</li> <br>
+          <li><b>Personalized Itineraries:</b> We understand that each traveler has distinct preferences
+            and aspirations. That's why we craft tailor-made itineraries, meticulously designed to
+            match your interests, budget, and desired pace of exploration. Whether you're a thrill-seeker,
+            history buff, nature lover, or culinary enthusiast, we have the perfect adventure waiting for
+            you.</li><br>
+          <li><b>Unforgettable Experiences:</b> At Gateway World Tour, we believe that the most extraordinary
+            moments come from immersing yourself in the essence of a place. From witnessing breathtaking
+            natural wonders to delving into vibrant local traditions, our tours go beyond the surface,
+            allowing you to truly connect with the world and its people.
+
+          </li><br>
+
+          <li><b>Exceptional Quality and Service:</b> We hold ourselves to the highest standards of excellence.
+            From hand-picked accommodations to reliable transportation, every aspect of your journey is
+            carefully curated to provide comfort, convenience, and a seamless experience. Our dedicated
+            team is available around the clock to address any queries or concerns, ensuring your peace
+            of mind throughout your travels.
+          </li><br>
+          <li><b>Sustainable Travel:</b> As responsible travelers, we are committed to preserving the
+            environments and communities we visit. We prioritize eco-friendly practices, support local
+            initiatives, and promote cultural appreciation, allowing you to make a positive impact while
+            creating lasting memories.
+          </li>
+
+        </ol>
+        </p>
+
+        <p>
+          <b>Destinations we offer:</b>
+        <ol>
+          <li><b>Majestic Mountains:</b> Explore the snow-capped peaks of the Himalayas, the lush
+            Andes, or the stunning Rockies, and embark on exhilarating treks, mountain biking
+            adventures, or scenic drives that will leave you in awe.</li><br>
+          <li><b>Enchanting Cultures:</b> Immerse yourself in the vibrant traditions of Asia, the
+            rich heritage of Europe, the ancient wonders of the Middle East, or the indigenous
+            cultures of the Americas. Discover the world's most iconic landmarks and hidden gems
+            through our immersive cultural tours.
+          </li><br>
+          <li><b>Pristine Beaches:</b> Unwind on breathtaking tropical beaches with crystal-clear waters
+            and palm-fringed shores. Whether you're dreaming of the Maldives, the Caribbean, or Southeast
+            Asia, our beach getaways will transport you to paradise.
+          </li><br>
+          <li><b>Thrilling Safaris:</b> Embark on unforgettable wildlife safaris in Africa, where you
+            can witness the majestic Big Five in their natural habitats. Get up close and personal
+            with elephants, lions, giraffes, and more, creating memories that will last a lifetime
+          </li><br>
+          <li><b>Epic Road Trips:</b> Hit the open road and embark on a thrilling adventure, traversing
+            iconic routes such as Route 66, Australia's Great Ocean Road, or the stunning coastal
+            drives of California. Experience the freedom and excitement of a road trip tailored to
+            your preferences.
+          </li><br>
+        </ol>
+        </p>
+        <p>Your journey starts here. Let Gateway World Tour be your trusted partner in creating extraordinary
+          travel experiences. Contact us today to embark on a world of adventure, exploration, and unparalleled
+          memories.</p>
+      </div>
+      <div class="col-md-4">
+        <div
+          style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+          <p style="text-align: center; font-weight: bold; background-color: gray; color: white;">
+            <marquee>Most Visited Places</marquee>
+          </p>
+          <!-- ------------------------------------------------------------------------------------------------------------ -->
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/KASHMIR.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/MANALIPIC3.jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/ALMATY PIC-3.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/DUBAI -5.jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/DUBAI -5.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/JAIPUR PIC.jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div>
+
+          <!-- ------------------------------------------------------------------------------------------------------------ -->
+        </div>
+        <br>
+        <br>
+        <div
+          style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+          <p style="text-align: center; font-weight: bold; background-color: gray; color: white;">
+            <marquee>Beautiful Places</marquee>
+          </p>
+          <!-- ------------------------------------------------------------------------------------------------------------ -->
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/EGYPT PIC.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/KUEKENHOF .jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/LAKSH PIC 3.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/MACAU-2.jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/MANALI PIC 1.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/SEY PIC 1.jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div>
+
+          <!-- ------------------------------------------------------------------------------------------------------------ -->
+        </div>
+        <br><br>
+        <div
+          style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+          <p style="text-align: center; font-weight: bold; background-color: gray; color: white;">
+            <marquee>Recent Posts</marquee>
+          </p>
+          <!-- ------------------------------------------------------------------------------------------------------------ -->
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/BANGKOK - 1.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/KRAVICA WATERFALLS.jpg') }}" alt="Image 2"
+                class="img-fluid">
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/SRILANKA PIC 3.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/JAKARTA PIC .jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div><br>
+          <div class="row">
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/AUSTRALIA PIC 2.jpg') }}" alt="Image 1" class="img-fluid">
+            </div>
+            <div class="col-6">
+              <img src="{{ url_for('static', filename='images/JAIPUR PIC.jpg') }}" alt="Image 2" class="img-fluid">
+            </div>
+          </div>
+
+          <!-- ------------------------------------------------------------------------------------------------------------ -->
+        </div>
+
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <!-- <p style="color: gray; font-weight: bold;">About</p> -->
+          <!-- <p style="color: white;">
+                      Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+                      
+                      At Gateway World Tour, we believe that travel is not just about visiting new places; 
+                      it's about embarking on transformative journeys that enrich your soul, broaden your 
+                      horizons, and create lifelong memories. </p> -->
+        </div>
+      </div>
+      <br><br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tour | Home</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+ 
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <a class="navbar-brand" href="{{ url_for('home') }}">
+    <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+      class="d-inline-block align-top" alt="">
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('about') }}" id="id">ABOUT</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h1 style="font-weight: bold; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">Welcome to Gateway World Tour</h1>
+      <p style="font-weight: bold; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">Explore the world with us!</p>
+      <a href="{{ url_for('tours') }}" class="btn btn-dark" role="button">View Tours</a>
+    </div>
+  </section>
+  <br>
+<br>
+  
+  <div class="slideshow-container">
+
+    <div class="mySlides fade">
+      <div class="numbertext"></div>
+      <img src="{{ url_for('static', filename='images/BAKU.jpg') }}" style="width:100%">
+      <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);"><h1 >BAKU</h1>
+        <h2>Capital of Azerbaijan</h2>
+      </div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext"></div>
+      <img src="{{ url_for('static', filename='images/AUS.jpg') }}" style="width:100%">
+      <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);"><h1 >AUSTRALIA</h1>
+        <h2>Country in Oceania</h2>
+      </div>
+    </div>
+
+    <div class="mySlides fade">
+      <div class="numbertext"></div>
+      <img src="{{ url_for('static', filename='images/MACAU.jpg') }}" style="width:100%">
+      <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);"><h1 >MACAU</h1>
+        <h2>Special administrative regions of China
+        </h2>
+      </div>
+    </div>
+
+  </div>
+  <br>
+
+  <div style="text-align:center">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let i;
+      let slides = document.getElementsByClassName("mySlides");
+      let dots = document.getElementsByClassName("dot");
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1 }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex - 1].style.display = "block";
+      dots[slideIndex - 1].className += " active";
+      setTimeout(showSlides, 2000); // Change image every 2 seconds
+    }
+  </script>
+  <br>
+  <br>
+  <h4
+    style="text-align: center; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+    Popular Destinations Around the world</h4>
+  <br>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/AMERICA1.jpg') }}" class="card-img-top" alt="Image 1">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">AMERICA</p>
+            <!-- <p class="card-text"></p> -->
+            <a href="{{ url_for('america') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/ALMATY1.jpg') }}" class="card-img-top" alt="Image 2">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">ALMATY</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('almaty') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/AUSTRALIA1.jpg') }}" class="card-img-top" alt="Image 3">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">AUSTRALIA</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="#" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/BAKU.jpg') }}" class="card-img-top" alt="Image 4">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">BAKU</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('baku') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <br><br>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/PATTAYA1.jpg') }}" class="card-img-top" alt="Image 1">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">PATTAYA </p>
+            <!-- <p class="card-text"></p> -->
+            <a href="#" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/BHUTHAN1.jpg') }}" class="card-img-top" alt="Image 2">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">BHUTHAN</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('bhutan') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/ANDAMAN1.jpg') }}" class="card-img-top" alt="Image 3">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">ANDAMAN</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('andaman') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/DARGEELING1.jpg') }}" class="card-img-top" alt="Image 4">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">DARGEELING</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('darjeeling') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <br><br>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/KASHMIR1.jpg') }}" class="card-img-top" alt="Image 1">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">KASHMIR</p>
+            <!-- <p class="card-text"></p> -->
+            <a href="{{ url_for('kashmir') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/RAJASTHAN1.jpg') }}" class="card-img-top" alt="Image 2">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">RAJASTHAN</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('rajasthan') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/MALDVIES1.jpg') }}" class="card-img-top" alt="Image 3">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">MALDVIES</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('maldives') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card">
+          <img src="{{ url_for('static', filename='images/SEY1.jpg') }}" class="card-img-top" alt="Image 4">
+          <div class="card-body">
+            <p class="card-title" style="font-weight: bold;">SEYCHELLES</p>
+            <!-- <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> -->
+            <a href="{{ url_for('seychelles') }}" class="btn btn-dark btn-sm float-right">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <br><br>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">
+            Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+
+            At Gateway World Tour, we believe that travel is not just about visiting new places;
+            it's about embarking on transformative journeys that enrich your soul, broaden your
+            horizons, and create lifelong memories. </p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/js/bootstrap.min.js"></script>
+</body>
+
+</html>

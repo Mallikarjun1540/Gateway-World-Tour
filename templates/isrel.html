@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tours | Jordan and Isrel</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    table {
+      width: 100%;
+      /* border-collapse: collapse; */
+      border: 1px solid black;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      /* text-align: left; */
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f2f2;  
+    }
+
+    @media screen and (max-width: 600px) {
+      table {
+        font-size: 10px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+
+    </a>
+    <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('about') }}" id="id">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <br>
+
+
+  <div class="row">
+    <div class="col-md-7">
+      <div class="container">
+        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(168, 6, 6);">Jordon and Isrel Tour</h2><br>
+        <p>Jordan and Israel are neighboring countries located in the Middle East.</p>
+        <p>
+            Jordan, officially known as the Hashemite Kingdom of Jordan, is a constitutional monarchy. It is
+             bordered by Israel to the west, Saudi Arabia to the south and southeast, Iraq to the northeast, 
+             and Syria to the north. The capital and largest city is Amman. Jordan has a diverse history 
+             that dates back to ancient times, with notable historical sites like Petra, a UNESCO World 
+             Heritage Site.</p>
+
+        <p>Israel, officially known as the State of Israel, is a parliamentary democracy located on the 
+            southeastern shore of the Mediterranean Sea. It shares borders with Lebanon to the north, Syria 
+            to the northeast, Jordan to the east, Egypt to the southwest, and the Palestinian territories to 
+            the east and west. Jerusalem is the capital and a significant religious and cultural center for
+             Judaism, Christianity, and Islam.</p>
+
+          <p>Both countries have complex histories and have been engaged in various conflicts, most notably
+             the Arab-Israeli conflict, which has had a significant impact on the region's geopolitics.
+              However, in recent times, there have been efforts towards peace and cooperation between the 
+              two nations and other countries in the Middle East.</p>
+
+      </div>
+
+
+      <div class="slideshow-container" style="width:500px;height: 300px;">
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/JORDAN PIC 1.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >BAKU</h1> -->
+            <!-- <h2>Capital of Azerbaijan</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/ISREAL PIC .jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >AUSTRALIA</h1> -->
+            <!-- <h2>Country in Oceania</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/JORDAN PIC 3.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >MACAU</h1> -->
+            <!-- <h2>Special administrative regions of China -->
+            <!-- </h2> -->
+          </div>
+        </div>
+
+      </div>
+      <br>
+
+      <div style="text-align:center">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) { slideIndex = 1 }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+          setTimeout(showSlides, 2000); // Change image every 2 seconds
+        }
+      </script>
+      <br>
+      <div class="container">
+        <h4 style="color: rgb(168, 6, 6);">Facts About Isrel and Jordan</h4>
+        <table>
+          <tr>
+            <th>FACT</th>
+            <th>DESCRIPTION(Jordan)</th>
+            <th>DESCRIPTION(Isrel)</th>
+
+          </tr>
+          <tr>
+            <td>Capital</td>
+            <td> Amman</td>
+            <td>Jerusalem</td>
+          </tr>
+          <tr>
+            <td>Government</td>
+            <td>Constitutional Monarchy</td>
+            <td>Parliamentary Democracy</td>
+          </tr>
+          <tr>
+            <td>Official Language</td>
+            <td>Arabic</td>
+            <td>Hebrew, Arabic</td>
+          </tr>
+          <tr>
+            <td>Population</td>
+            <td>Approximately 10.8 million (2021)</td>
+            <td>Approximately 9.3 million (2021)</td>
+          </tr>
+
+          <tr>
+            <td>  Currency</td>
+            <td>Jordanian Dinar (JOD)</td>
+            <td>Israeli New Shekel (ILS)</td>
+          </tr>
+          <tr>
+            <td>Major Religion</td>
+            <td>Islam</td>
+            <td>Judaism</td>
+          </tr>
+          <tr>
+            <td>Significant City</td>
+            <td>Petra (historical site)</td>
+            <td>Tel Aviv (economic center)</td>
+          </tr>
+          <tr>
+            <td>Independence</td>
+            <td>May 25, 1946</td>
+            <td>May 14, 1948</td>
+          </tr>
+          <tr>
+            <td>Borders</td>
+            <td>Syria, Iraq, Saudi Arabia, Israel</td>
+            <td>Lebanon, Syria, Jordan, Egypt, Palestinian territories</td>
+          </tr>
+          <tr>
+            <td>Notable Landmark</td>
+            <td>Ancient city of Petra</td>
+            <td>Western Wall (Jerusalem)</td>
+          </tr>
+      
+        </table>
+      </div>
+    </div>
+    <div class="col-md-5">
+      <br><br>
+      <h4 style="color: rgb(168, 6, 6);">Details of Tour</h4>
+      
+        <form action="/isrelpdf" method="POST">
+          <input type="hidden" name="name" value="isrel PDF">
+          <label for="">To know more about the tour</label>
+          <button type="submit" name="isrel_btn" class="btn btn-link">Click Here</button>
+        </form>
+
+      <table>
+        <tr>
+          <th>SUBJECT</th>
+          <th>INFORMATION</th>
+        </tr>
+        <tr>
+            <td>Places to be covered</td>
+            <td>AMMAM – TIBERIAS – BETHLEHEM – PETRA</td>
+
+        </tr>
+        <tr>
+          <td>Duration</td>
+          <td>07 NIGHTS - 08 DAYS</td>
+        </tr>
+        <tr>
+          <td>Food</td>
+          <td>All meals included in the package</td>
+        </tr>
+        <tr>
+          <td>Tour Cost Includes</td>
+          <td>
+            <ol>
+              <li>Air ticket and airport tax from Bangalore and Return </li>
+              <li>Accommodation at below mentioned hotel -3*Star</li>
+              <li>Meal plan as per itinerary</li>
+              <li>Tours and Transfers by Air Conditioner Vehicle on Private Basis</li>
+              <li>Service of English Speaking Guide as per the itinerary </li>
+              <li>02 (500 ML) Water bottles per Person per day</li>
+              <li>Jordon Visa Fee and Israel Visa fee</li>
+              <li>Travel insurance Up to 60 Years of age</li>
+              <li>All applicable GST</li>
+              
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>Tour Cost Does Not Include</td>
+          <td>
+            <ol>
+              <li>Personal Expenses
+              </li>
+              <li>Any services not mentioned under Inclusions</li>
+              <li>Water Sports Activities / Entrance Fees/ Boat Rise/ Ferry Ride etc</li>
+              <li>Any Supplement charges / Mandatory Gala</li>
+              <li>dinner charges has to be paid by the Guest</li>
+              <li>Airport Taxes at Male Airport</li>
+              <li>Optional cost</li>
+            <li>All Taxes applicable</li>
+            </ol>
+          </td>
+        </tr>
+        
+      </table>
+      <p>For any queries contact us: <a href="{{ url_for('contact') }}">Click here</a></p>
+      <div style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+        <p style="text-align: center; font-weight: bold; color:black;">
+          Gallery of Jordan and Isrel
+        </p>
+        <!-- ------------------------------------------------------------------------------------------------------------ -->
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/JORDAN PIC 4.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/ISREAL PIC 3 .jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div><br>
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/ISREAL PIC 4 .jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/ISREAL PIC 5 .jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+  <br><br>
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">
+            Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+
+            At Gateway World Tour, we believe that travel is not just about visiting new places;
+            it's about embarking on transformative journeys that enrich your soul, broaden your
+            horizons, and create lifelong memories. </p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

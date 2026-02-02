@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tours | Shimla - Manali</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    table {
+      width: 100%;
+      /* border-collapse: collapse; */
+      border: 1px solid black;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      /* text-align: left; */
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f2f2;  
+    }
+
+    @media screen and (max-width: 600px) {
+      table {
+        font-size: 10px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+
+    </a>
+    <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('about') }}" id="id">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <br>
+
+
+  <div class="row">
+    <div class="col-md-7">
+      <div class="container">
+        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(168, 6, 6);">Shimla - Manali Tour</h2><br>
+        <p>
+            Shimla and Manali are two popular hill stations located in the northern Indian state of Himachal 
+            Pradesh. Both destinations attract tourists from all over the world due to their picturesque 
+            landscapes, pleasant climate, and numerous recreational activities.</p>
+
+        <p>Shimla, the capital city of Himachal Pradesh, is nestled in the Himalayan foothills. It was once 
+            the summer capital of British India and still retains its colonial charm with beautiful 
+            Victorian-era architecture. The town is adorned with lush greenery, meandering streets, and 
+            breathtaking vistas. The Mall Road, a bustling shopping street, is a major attraction, offering 
+            a variety of shops, restaurants, and cafes. Shimla is also home to the famous Jakhu Temple, 
+            dedicated to Lord Hanuman, and the scenic Ridge, which offers stunning panoramic views of the 
+            surrounding mountains.</p>
+
+            <p>On the other hand, Manali is situated further north and is a paradise for nature enthusiasts 
+                and adventure seekers. It is surrounded by towering snow-capped peaks, lush valleys, and 
+                gushing rivers. Manali offers a wide range of activities such as trekking, river rafting,
+                 paragliding, and skiing (during winters) that make it a magnet for adventure lovers. The
+                  nearby Rohtang Pass and Solang Valley add to the allure, providing opportunities for snow
+                   adventures and breathtaking views. Besides its natural beauty, Manali also boasts some 
+                   ancient temples like Hidimba Devi Temple and Manu Temple, which attract 
+                   spiritual tourists.</p>
+
+      </div>
+
+
+      <div class="slideshow-container" style="width:500px;height: 300px;">
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/MANALI PIC 1.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >BAKU</h1> -->
+            <!-- <h2>Capital of Azerbaijan</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/SHIMLA PIC 1.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >AUSTRALIA</h1> -->
+            <!-- <h2>Country in Oceania</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/MANALI PIC 2.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >MACAU</h1> -->
+            <!-- <h2>Special administrative regions of China -->
+            <!-- </h2> -->
+          </div>
+        </div>
+
+      </div>
+      <br>
+
+      <div style="text-align:center">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) { slideIndex = 1 }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+          setTimeout(showSlides, 2000); // Change image every 2 seconds
+        }
+      </script>
+      <br>
+      <div class="container">
+        <h4 style="color: rgb(168, 6, 6);">Facts About Shimla - Manali</h4>
+        <table>
+          <tr>
+            <th>FACT</th>
+            <th>Shimla</th>
+            <th>Manali</th>
+
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td>Himachal Pradesh, India</td>
+            <td>Himachal Pradesh, India</td>
+          </tr>
+          <tr>
+            <td>Best Time to Visit</td>
+            <td>March to June, October to November</td>
+            <td>April to June, September to October</td>
+          </tr>
+          <tr>
+            <td>Main Attractions</td>
+            <td>The Mall Road, Jakhu Temple, The Ridge</td>
+            <td>Rohtang Pass, Solang Valley, Hidimba Devi Temple</td>
+          </tr>
+          <tr>
+            <td>Activities</td>
+            <td>Sightseeing, Shopping, Trekking</td>
+            <td>Adventure Sports (Rafting, Paragliding), Skiing (in winter)</td>
+          </tr>
+
+          <tr>
+            <td>Climate</td>
+            <td>Mild summers, Cold winters</td>
+            <td>	Mild summers, Cold winters</td>
+          </tr>
+          <tr>
+            <td>Accessibility</td>
+            <td>Well-connected by road, rail, and air</td>
+            <td>Well-connected by road, nearest airport in Bhuntar (50 km away)</td>
+          </tr>
+          <tr>
+            <td>Popular for</td>
+            <td>Colonial architecture, Scenic beauty</td>
+            <td>Adventure sports, Snow-capped mountains</td>
+          </tr>
+          <tr>
+            <td>Nearby Attractions</td>
+            <td>	Kufri, Chail, Naldehra</td>
+            <td>Manikaran, Naggar Castle, Vashisht Hot Springs</td>
+          </tr>
+         
+      
+
+
+
+        </table>
+      </div>
+    </div>
+    <div class="col-md-5">
+      <br><br>
+      <h4 style="color: rgb(168, 6, 6);">Details of Tour</h4>
+      
+        <form action="/shimlapdf" method="POST">
+          <input type="hidden" name="name" value="shimla PDF">
+          <label for="">To know more about the tour</label>
+          <button type="submit" name="shimla_btn" class="btn btn-link">Click Here</button>
+        </form>
+
+      <table>
+        <tr>
+          <th>SUBJECT</th>
+          <th>INFORMATION</th>
+        </tr>
+        <!-- <tr>
+          <td>Places to be coverd in Bali</td>
+          <td>kintamani </td>
+        </tr> -->
+        <tr>
+          <td>Duration</td>
+          <td>06 NIGHTS / 07 DAYS</td>
+        </tr>
+        <tr>
+          <td>Food</td>
+          <td>All meals included in the package</td>
+        </tr>
+        <tr>
+          <td>Tour Cost Includes</td>
+          <td>
+            <ol>
+              <li>Airfare and Airport taxes </li>
+              <li>Arrival Departure Airport transfer on Private Basis</li>
+              <li>06Nights Accommodation at mentioned category hotel with breakfast All Dinner at Hotel Restaurant</li>
+              <li>Sightseeing as mentioned in the Itinerary </li>
+              <li>State tax, toll charge, parking, driver allowance. </li>
+             
+              <li>Applicable GST </li>
+              
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>Tour Cost Does Not Include</td>
+          <td>
+            <ol>
+              <li>Anything not included in the itinerary
+              </li>
+              <li>Meals other than those specified Room Heater Charges Entrance, ride, tips entrance, Narkanda, 
+                Tattapani, Atal Tunnel, Snow Point / Rohtang Pass, ride, tips, Any other item not listed in cost 
+                includes section</li>
+              
+            </ol>
+          </td>
+        </tr>
+        
+      </table>
+      <p>For any queries contact us: <a href="{{ url_for('contact') }}">Click here</a></p>
+      <div style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+        <p style="text-align: center; font-weight: bold; color:black;">
+          Gallery of Shimla - Manali
+        </p>
+        <!-- ------------------------------------------------------------------------------------------------------------ -->
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/SHIMLA PIC 2.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/MANALI PIC 2.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div><br>
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/SHIMLA PIC 3.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/MANALI PIC 3.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+  <br><br>
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">
+            Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+
+            At Gateway World Tour, we believe that travel is not just about visiting new places;
+            it's about embarking on transformative journeys that enrich your soul, broaden your
+            horizons, and create lifelong memories. </p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

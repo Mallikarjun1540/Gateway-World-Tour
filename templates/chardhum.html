@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tours | Char Dham</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    table {
+      width: 100%;
+      /* border-collapse: collapse; */
+      border: 1px solid black;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      /* text-align: left; */
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f2f2;  
+    }
+
+    @media screen and (max-width: 600px) {
+      table {
+        font-size: 10px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+
+    </a>
+    <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('about') }}" id="id">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <br>
+
+
+  <div class="row">
+    <div class="col-md-7">
+      <div class="container">
+        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(168, 6, 6);">Char Dham Tour</h2><br>
+        <p>Char Dham is a revered pilgrimage circuit situated in the Himalayan region of India. It comprises 
+            four sacred Hindu sites, each representing different deities and revered for their spiritual 
+            significance. The Char Dham sites are:.</p>
+<ol>
+            <li>Badrinath: Located in Uttarakhand, Badrinath is dedicated to Lord Vishnu and is one of the holiest temples in India. It is nestled amidst the stunning Himalayan peaks and attracts devotees seeking blessings and salvation.</li>
+
+            <li>Kedarnath: Situated in Uttarakhand, Kedarnath is dedicated to Lord Shiva and is known for its picturesque location near the Mandakini River. The temple holds immense importance in Hindu mythology and is believed to be one of the twelve Jyotirlingas.</li>
+            
+            <li>Gangotri: Located in Uttarakhand, Gangotri is the origin point of the sacred Ganges River. It is dedicated to Goddess Ganga and attracts devotees who wish to take a dip in the holy waters for spiritual purification.</li>
+            
+            <li> Yamunotri: Situated in Uttarakhand, Yamunotri is the source of the Yamuna River and is dedicated to Goddess Yamuna. It is believed that a visit to this temple grants protection from untimely death.</li>
+</ol>
+      </div>
+
+
+      <div class="slideshow-container" style="width:500px;height: 300px;">
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/BADRINATH .jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >BAKU</h1> -->
+            <!-- <h2>Capital of Azerbaijan</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/GANGOTRI .jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >AUSTRALIA</h1> -->
+            <!-- <h2>Country in Oceania</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/KEDARNATH .jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >MACAU</h1> -->
+            <!-- <h2>Special administrative regions of China -->
+            <!-- </h2> -->
+          </div>
+        </div>
+
+      </div>
+      <br>
+
+      <div style="text-align:center">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) { slideIndex = 1 }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+          setTimeout(showSlides, 2000); // Change image every 2 seconds
+        }
+      </script>
+      <br>
+      <div class="container">
+        <h4 style="color: rgb(168, 6, 6);">Facts About Char Dham</h4>
+        <table>
+          <tr>
+            <th>SITE</th>
+            <th>LOCATION</th>
+            <th>DEITY</th>
+            <th>SIGNIFICANCE</th>
+
+          </tr>
+          <tr>
+            <td>Badrinath</td>
+            <td>	Uttarakhand, India</td>
+            <td>Lord Vishnu</td>
+            <td>One of the holiest temples in India</td>
+          </tr>
+          <tr>
+            <td>Kedarnath</td>
+            <td>Uttarakhand, India</td>
+            <td>Lord Shiva</td>
+            <td>One of the twelve Jyotirlingas</td>
+          </tr>
+          <tr>
+            <td>Gangotri</td>
+            <td>Uttarakhand, India</td>
+            <td>Goddess Ganga</td>
+            <td>Origin point of the sacred Ganges River</td>
+          </tr>
+          <tr>
+            <td>Yamunotri</td>
+            <td>Uttarakhand, India</td>
+            <td>Goddess Yamuna</td>
+            <td>Source of the Yamuna River</td>
+          </tr>
+
+          <tr>
+            <td>Source of the Yamuna River</td>
+            <td>Summer months</td>
+            <td> - </td>
+            <td>	Sacred journey for spiritual fulfillment</td>
+          </tr>
+          <tr>
+            <td>Accessibility</td>
+            <td>Temples open in summer</td>
+            <td> - </td>
+            <td>Heavy snowfall during winter months </td>
+          </tr>
+          <tr>
+            <td>Importance</td>
+            <td> 	Hindu mythology</td>
+            <td> - </td>
+            <td>Significant religious and cultural sites</td>
+          </tr>
+          
+      
+
+
+
+        </table>
+      </div>
+    </div>
+    <div class="col-md-5">
+      <br><br>
+      <h4 style="color: rgb(168, 6, 6);">Details of Tour</h4>
+      
+        <form action="/chardhumpdf" method="POST">
+          <input type="hidden" name="name" value="chardhum PDF">
+          <label for="">To know more about the tour</label>
+          <button type="submit" name="chardhum_btn" class="btn btn-link">Click Here</button>
+        </form>
+
+      <table>
+        <tr>
+          <th>SUBJECT</th>
+          <th>INFORMATION</th>
+        </tr>
+        <!-- <tr>
+          <td>Places to be coverd in Bali</td>
+          <td>kintamani </td>
+        </tr> -->
+        <tr>
+          <td>Duration</td>
+          <td>05 DAYS – 04 NIGHTS</td>
+        </tr>
+        <tr>
+          <td>Food</td>
+          <td>All meals included in the package</td>
+        </tr>
+        <tr>
+          <td>Tour Cost Includes</td>
+          <td>
+            <ol>
+               <li> Onward and Return Air tickets with Airport taxes on Similar airlines </li>
+               <li> Arrival and departure airport transfers</li>
+               <li> Transport from Ex Dehradun Airport/Haridwar all vehicles are NON-AC Tempo Traveller Vehicle in hills areas.</li> 
+               <li> Toll tax and parking</li>
+               <li> Driver Allowance</li>
+               <li> Accommodation </li>
+               <li> Daily Breakfast and Dinner at hotels only</li>
+               <li> All applicable Taxes</li>
+              
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>Tour Cost Does Not Include</td>
+          <td>
+            <ol>
+                <li>VIP Darshan </li>
+                <li>Helicopter ticket and VIP Darshan charges</li>
+               <li> Expenses of personal nature such as tips, telephone calls, laundry, liquor etc.</li>
+               <li> Any other item not specified in 'Tour include'</li>
+               <li> Porterage during trekking</li>
+               <li> Entrance fees during sightseeing</li>
+               <li> Travel Insurance</li>
+               <li> Expense incurred due to bad weather condition, road closes, landslides etc.</li>
+            </ol>
+          </td>
+        </tr>
+        
+      </table>
+      <p>For any queries contact us: <a href="{{ url_for('contact') }}">Click here</a></p>
+      <div style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+        <p style="text-align: center; font-weight: bold; color:black;">
+          Gallery of Char Dham
+        </p>
+        <!-- ------------------------------------------------------------------------------------------------------------ -->
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/BADRINATH 1.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/GANGOTRI 1.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div><br>
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/KEDARNATH - 1.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/YAMUNOTHRI .jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+  <br><br>
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">
+            Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+
+            At Gateway World Tour, we believe that travel is not just about visiting new places;
+            it's about embarking on transformative journeys that enrich your soul, broaden your
+            horizons, and create lifelong memories. </p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

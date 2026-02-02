@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tours | Andaman</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    table {
+      width: 100%;
+      /* border-collapse: collapse; */
+      border: 1px solid black;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      /* text-align: left; */
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f2f2;  
+    }
+
+    @media screen and (max-width: 600px) {
+      table {
+        font-size: 10px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+
+    </a>
+    <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('about') }}" id="id">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <br>
+
+
+  <div class="row">
+    <div class="col-md-7">
+      <div class="container">
+        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(168, 6, 6);">Andaman Tour</h2><br>
+        <p>
+            The Andaman Islands, also known as the Andaman and Nicobar Islands, are a group of picturesque 
+            islands located in the Bay of Bengal, off the eastern coast of India. This archipelago consists
+             of around 572 islands, out of which only a few are inhabited. The Andaman Islands are renowned 
+             for their stunning white-sand beaches, crystal-clear waters, and lush tropical forests.</p>
+
+        <p>The indigenous tribes of the Andaman Islands have a fascinating cultural history, and the islands
+             were historically used as a British penal colony. Today, they are a popular tourist destination,
+              attracting visitors from around the world who come to explore the diverse marine life through 
+              activities like snorkeling and scuba diving. The coral reefs surrounding the islands are teeming
+               with vibrant underwater life, making it a paradise for nature enthusiasts and adventure seekers 
+               alike.
+
+        </p>
+
+         
+
+      </div>
+
+
+      <div class="slideshow-container" style="width:500px;height: 300px;">
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/ANDAMAN PIC 1.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >BAKU</h1> -->
+            <!-- <h2>Capital of Azerbaijan</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/ANDAMAN PIC 2.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >AUSTRALIA</h1> -->
+            <!-- <h2>Country in Oceania</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/ANDAMAN PIC 3.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >MACAU</h1> -->
+            <!-- <h2>Special administrative regions of China -->
+            <!-- </h2> -->
+          </div>
+        </div>
+
+      </div>
+      <br>
+
+      <div style="text-align:center">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) { slideIndex = 1 }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+          setTimeout(showSlides, 2000); // Change image every 2 seconds
+        }
+      </script>
+      <br>
+      <div class="container">
+        <h4 style="color: rgb(168, 6, 6);">Facts About Andaman</h4>
+        <table>
+          <tr>
+            <th>FACT</th>
+            <th>DESCRIPTION</th>
+
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td>	Bay of Bengal, off the eastern coast of India</td>
+          </tr>
+          <tr>
+            <td>Number of Islands</td>
+            <td>Approximately 572 islands (few inhabited)</td>
+          </tr>
+          <tr>
+            <td>Capital</td>
+            <td>Port Blair</td>
+          </tr>
+          <tr>
+            <td>Major Airport</td>
+            <td>   Veer Savarkar International Airport, Port Blair</td>
+          </tr>
+
+          <tr>
+            <td>Indigenous Tribes	</td>
+            <td>	Various indigenous tribes with distinct cultures and languages</td>
+          </tr>
+          <tr>
+            <td>Languages </td>
+            <td>	Hindi, Bengali, Tamil, Malayalam, and several indigenous languages</td>
+          </tr>
+          <tr>
+            <td>Famous Attractions</td>
+            <td> Cellular Jail, Radhanagar Beach, Ross Island, Havelock Island</td>
+          </tr>
+          <tr>
+            <td>Cellular Jail, Radhanagar Beach, Ross Island, Havelock Island</td>
+            <td>	Rich marine biodiversity with coral reefs and diverse sea creature</td>
+          </tr>
+          <tr>
+            <td>Popular Activities</td>
+            <td>Snorkeling, scuba diving, water sports, trekking, and sightseeing</td>
+          </tr>
+          <tr>
+            <td>Special Permits</td>
+            <td>	Certain areas require permits for tourists to visit</td>
+          </tr>
+         
+      
+
+
+
+        </table>
+      </div>
+    </div>
+    <div class="col-md-5">
+      <br><br>
+      <h4 style="color: rgb(168, 6, 6);">Details of Tour</h4>
+      
+        <form action="/andamanpdf" method="POST">
+          <input type="hidden" name="name" value="baku PDF">
+          <label for="">To know more about the tour</label>
+          <button type="submit" name="andaman_btn" class="btn btn-link">Click Here</button>
+        </form>
+
+      <table>
+        <tr>
+          <th>SUBJECT</th>
+          <th>INFORMATION</th>
+        </tr>
+        <!-- <tr>
+          <td>Places to be coverd in Bali</td>
+          <td>kintamani </td>
+        </tr> -->
+        <tr>
+          <td>Duration</td>
+          <td>05 NIGHTS – 06 DAYS</td>
+        </tr>
+        <tr>
+          <td>Food</td>
+          <td>All meals included in the package</td>
+        </tr>
+        <tr>
+          <td>Tour Cost Includes</td>
+          <td>
+            <ol>
+              <li>Air ticket and Airport tax return on Economy class </li>
+              <li>Daily Breakfast & Dinner (05 Occasions).s</li>
+              <li>Welcome drink on arrival (Non alcoholic).</li>
+              <li>Airport Pick up & Drop. </li>
+              <li>Harbour transfers & sightseeing by driver cum guide in an exclusive A/C vehicle.t </li>
+              <li>Accommodation in 01 DBL Rooms for 05 nights according to the package. </li>
+              <li>All Entry tickets, Boat / Ferry Charges & Forest Area Permit Charges. </li>
+              <li>Assistance at all arrival and departure points.</li>
+              <li>Guide Service on all days</li>
+              <li>Travel to Port Blair – Havelock – Neil - Port Blair by an A/C Luxury Cruise; Makruzz (Premium  Class)/ 
+                Nautika (Luxury Class) / Aashi Cruise (Deluxe Class) / Green Ocean (Luxury Class), as per subject to 
+                availability.</li>
+              <li>Applicable GST </li>
+              
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>Tour Cost Does Not Include</td>
+          <td>
+            <ol>
+              <li>Vehicle at disposal at Port Blair & Havelock.
+              </li>
+              <li>Any personal expenses. Room service and special orders. Alcoholic and non-alcoholic beverages</li>
+              <li>Any extra excursions or sightseeing apart from the suggested tour itinerary</li>
+              <li>Guide Charges, Camera Tickets are NOT INCLUDED in the mentioned cost of Sightseeing &
+                Transfers.Other meals not mentioned laundry, telephone calls, and incidentals</li>
+                <li>Any additional charges arising due to natural calamities, political disturbances, VIP movement, 
+                    etc.</li>
+            </ol>
+          </td>
+        </tr>
+        
+      </table>
+      <p>For any queries contact us: <a href="{{ url_for('contact') }}">Click here</a></p>
+      <div style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+        <p style="text-align: center; font-weight: bold; color:black;">
+          Gallery of Andaman
+        </p>
+        <!-- ------------------------------------------------------------------------------------------------------------ -->
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/ANDAMAN PIC 4.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/ANDAMAN PIC 6.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div><br>
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/NICOBAR PIC 5.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/ANDAMAN PIC 2.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+  <br><br>
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">
+            Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+
+            At Gateway World Tour, we believe that travel is not just about visiting new places;
+            it's about embarking on transformative journeys that enrich your soul, broaden your
+            horizons, and create lifelong memories. </p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

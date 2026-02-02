@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  
+    <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+    <!-- Custom CSS -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="{{ url_for('home') }}">
+          <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+            class="d-inline-block align-top" alt="">
+    
+        </a>
+        <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+                <a class="btn btn-dark" href="{{ url_for('login') }}" id="id">LOGIN</a>&nbsp;
+              </li>
+            
+            
+            <li class="nav-item">
+              <a class="btn btn-dark" href="{{ url_for('logout') }}" id="id">LOGOUT</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    <br>
+    <center>
+ <div style="text-align: center;box-shadow: 0 0 5px rgba(0, 0, 0, 0.3); border: 1px solid #ccc; display: inline-block; padding: 10px;">
+    <h2 style="font-weight: bold;font-family:'Times New Roman', Times, serif;text-align: center;">Admin Login</h2>
+
+    <form action="/login" method="POST">
+        <div>
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" required>
+        </div>
+        <div>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required>
+        </div><br>
+        <input type="submit" class="btn btn-primary" value="Log In">
+    </form>
+</div>
+</center>
+</body>
+</html>

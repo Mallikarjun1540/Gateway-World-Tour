@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <!-- <title>Carousel Example</title> -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tour | Tours</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- Favicon image -->
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+            aria-haspopup="true" aria-expanded="false">
+            INTERNATIONAL TOURS
+          </a>
+          <div class="dropdown-content multi-column" style="width:600px; height:auto; overflow: auto;">
+            <a href="{{ url_for('almaty') }}">ALMATY</a>
+            <a href="{{ url_for('america') }}">AMERICA</a>
+            <a href="#">AUSTRALIA</a>
+            <a href="{{ url_for('baku') }}">BAKU</a>
+            <a href="#">BANGKOK PATTAYA</a>
+            <a href="{{ url_for('bhutan') }}">BHUTAN</a>
+            <a href="{{ url_for('beijing') }}">SHANGHAI - BEIJING</a>
+            <a href="#">BISHKEK</a>
+            <a href="#">CHINA</a>
+            <a href="{{ url_for('croatia') }}">CROATIA</a>
+            <a href="#">DUBAI</a>
+            <a href="{{ url_for('egypt') }}">EGYPT</a>
+            <a href="#">EUROPE</a>
+            <a href="{{ url_for('greece') }}">GREECE</a>
+            <a href="{{ url_for('bali') }}">BALI</a>
+            <a href="{{ url_for('isrel') }}">ISREAL</a>
+            <a href="#">JAKARTA</a>
+            <a href="{{ url_for('japan') }}">JAPAN</a>
+            <a href="#">KENYA</a>
+            <a href="#">LANGKAWI</a>
+            <a href="{{ url_for('thailand') }}">THAILAND - MALAYSIA - SINGAPORE</a>
+            <a href="#">MOROCCO</a>
+            <a href="#">NEPAL</a>
+            <a href="{{ url_for('newzealand') }}">NEWZEALAND</a>
+            <a href="#">PHILLIPINES</a>
+            <a href="#">PHUKET - KRABI</a>
+            <a href="#">RUSSIA</a>
+            <a href="#">SCANDINAVIA</a>
+            <a href="{{ url_for('southafrica') }}">SOUTH AFRICA</a>
+            <a href="{{ url_for('srilanka') }}">SRILANKA</a>
+            <a href="{{ url_for('turkey') }}">TURKEY</a>
+            <a href="#">UZBEKISTAN</a>
+            <a href="{{ url_for('vietnam') }}">VIETNAM - CAMBODIA</a>
+
+
+
+            <!-- <a href="#">BHUTAN</a> -->
+
+
+
+
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+            aria-haspopup="true" aria-expanded="false">
+            DOMESTIC TOURS
+          </a>
+          <div class="dropdown-content">
+            <a href="{{ url_for('andaman') }}">ANDAMAN</a>
+            <a href="{{ url_for('chardhum') }}">CHAR DHAM</a>
+            <a href="{{ url_for('darjeeling') }}">GANGTOK – PELLING – DARJEELING</a>
+            <a href="{{ url_for('delhi') }}">DELHI - AGRA - JAIPUR</a>
+            <a href="{{ url_for('gujarat') }}">GUJARAT</a>
+            <a href="{{ url_for('kashmir') }}">KASHMIR</a>
+            <a href="{{ url_for('lakshadweep') }}">LAKSHADWEEP</a>
+            <a href="{{ url_for('leh') }}">LEH LADHAK</a>
+            <!-- <a href="#">NORTH EAST</a> -->
+            <a href="{{ url_for('rajasthan') }}">RAJASTHAN</a>
+            <a href="{{ url_for('shimla') }}">SHIMLA MANALI</a>
+
+
+          </div>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+            aria-haspopup="true" aria-expanded="false">
+            HONEYMOON TOURS
+          </a>
+          <div class="dropdown-content">
+            <a href="{{ url_for('maldives') }}">MALDVIES</a>
+            <a href="{{ url_for('mauritius') }}">MAURITIUS</a>
+            <a href="{{ url_for('seychelles') }}">SEYCHELLES</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <img src="{{ url_for('static', filename='images/TURKEY.jpg') }}" alt="Norway" style="width:100%;">
+    <div class="text-block">
+      <h4>Nature</h4>
+      <p>What a beautiful sunrise</p>
+    </div>
+  </div>
+  <br><br>
+
+  <div class="row">
+    <div class="col-md-2">
+
+    </div>
+    <div class="col-md-8" style="text-align: center;">
+
+
+      <div>
+        <i class='fas fa-angle-double-left' style='font-size:24px'></i>
+        <i class='fas fa-globe-americas' style='font-size:24px'></i>
+        <i class='fas fa-angle-double-right' style='font-size:24px'></i>
+        <br><br>
+        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Explore the World!!</h2>
+        <p>It’s a big wide world out there. A world of cultural charms and natural wonders; of
+          mega-cities and remote outposts; of paths to cross and lessons to learn; of limitless
+          kindness and harsh realities.</p>
+
+        <p>We travel to enquire, to hear stories and to be awestruck by incredible scenery.
+          To witness the ingenuity and defiance of individuals and the remarkable output of
+          their cooperation. To be humbled by the history of yesterday, informed about the
+          politics of today and excited by the possibilities of tomorrow.</p>
+
+        <p>We travel to have fun.
+
+        </p>
+        <p>Anywhere We Roam is the story of our travels. The moments that moved us, the
+          characters we encountered and the stage upon which it is all set.</p>
+
+        <p>It's a big wide world out there, come see it with us.</p>
+      </div>
+    </div>
+    <div class="col-md-2">
+
+    </div>
+  </div>
+  <div class="container-fluid">
+    <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Photo Gallery</h2>
+    <div class="scroll-container">
+      <img src="{{ url_for('static', filename='images/OSLO.jpg') }}" alt="Cinque Terre" width="600" height="400">
+      <img src="{{ url_for('static', filename='images/CAMBODIA.jpg') }}" alt="Forest" width="600" height="400">
+      <img src="{{ url_for('static', filename='images/NEPAL.jpg') }}" alt="Northern Lights" width="600" height="400">
+      <img src="{{ url_for('static', filename='images/KASHMIR1.jpg') }}" alt="Mountains" width="600" height="400">
+      <img src="{{ url_for('static', filename='images/NEWZEALAND.jpg') }}" alt="Mountains" width="600" height="400">
+      <img src="{{ url_for('static', filename='images/NEWZEALAND1.jpg') }}" alt="Mountains" width="600" height="400">
+
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          
+
+            <div class="container" style="color: aliceblue;">
+            
+              <p><i class="fas fa-map-marker-alt"></i> Jayanagar Bangalore</p>
+              <p><i class="fas fa-envelope"></i> <a style="color: white;" href="mailto:email@example.com">gatewayworldtour23@gmail.com</a></p>
+              <p><i class="fas fa-phone"></i> <a style="color: white;" href="tel:+1234567890">+91 9620795117</a></p>
+          </div>
+          
+          &nbsp; &nbsp;<a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">Exploring the world is a thrilling and transformative endeavor that allows
+            individuals
+            to immerse themselves in different cultures, landscapes, and experiences. It is a journey
+            of discovery, self-growth, and broadening perspectives. Here's a description of what exploring
+            the world entails:.</p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

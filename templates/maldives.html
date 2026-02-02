@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tours | Maldives</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    table {
+      width: 100%;
+      /* border-collapse: collapse; */
+      border: 1px solid black;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      /* text-align: left; */
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f2f2;  
+    }
+
+    @media screen and (max-width: 600px) {
+      table {
+        font-size: 10px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+
+    </a>
+    <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('about') }}" id="id">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <br>
+
+
+  <div class="row">
+    <div class="col-md-7">
+      <div class="container">
+        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(168, 6, 6);">Maldives Tour</h2><br>
+        <p>
+            Maldives is a stunning tropical paradise located in the Indian Ocean, southwest of Sri Lanka and 
+            India. It is an archipelago consisting of 26 atolls, which are made up of over 1,000 coral islands. 
+            Known for its breathtaking white-sand beaches, crystal-clear turquoise waters, and vibrant marine 
+            life, the Maldives is a popular destination for luxury tourism and honeymooners.</p>
+
+        <p>The Maldives is renowned for its world-class resorts, offering overwater bungalows and a range of
+             water-based activities such as snorkeling, scuba diving, and water sports. The country's underwater
+              beauty is a major draw, with diverse coral reefs teeming with colorful fish, sharks, rays, and 
+              other marine creatures.</p>
+
+          <p>Being one of the world's lowest-lying countries, the Maldives faces the pressing challenge of 
+            rising sea levels due to climate change. This environmental concern has put the nation at the 
+            forefront of global discussions on sustainability and climate action.</p>
+
+      </div>
+
+
+      <div class="slideshow-container" style="width:500px;height: 300px;">
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/MALDVIES PIC 1.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >BAKU</h1> -->
+            <!-- <h2>Capital of Azerbaijan</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/MALDVIES PIC 2.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >AUSTRALIA</h1> -->
+            <!-- <h2>Country in Oceania</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/MALDVIES PIC 3.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >MACAU</h1> -->
+            <!-- <h2>Special administrative regions of China -->
+            <!-- </h2> -->
+          </div>
+        </div>
+
+      </div>
+      <br>
+
+      <div style="text-align:center">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) { slideIndex = 1 }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+          setTimeout(showSlides, 2000); // Change image every 2 seconds
+        }
+      </script>
+      <br>
+      <div class="container">
+        <h4 style="color: rgb(168, 6, 6);">Facts About Egypt</h4>
+        <table>
+          <tr>
+            <th>FACT</th>
+            <th>DESCRIPTION</th>
+
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td> Indian Ocean, southwest of Sri Lanka and India</td>
+          </tr>
+          <tr>
+            <td>Capital</td>
+            <td>Malé</td>
+          </tr>
+          <tr>
+            <td>Population</td>
+            <td>Approximately 530,000 (as of 2021)</td>
+          </tr>
+          <tr>
+            <td>Official Language</td>
+            <td>Dhivehi (Maldivian)</td>
+          </tr>
+
+          <tr>
+            <td>  Currency</td>
+            <td>Maldivian Rufiyaa (MVR)</td>
+          </tr>
+          <tr>
+            <td>Government</td>
+            <td>Presidential Republic</td>
+          </tr>
+          <tr>
+            <td>President</td>
+            <td>Ibrahim Mohamed Solih</td>
+          </tr>
+          <tr>
+            <td>Religion</td>
+            <td>Islam</td>
+          </tr>
+          <tr>
+            <td>Time Zone</td>
+            <td> Maldives Time (MVT)</td>
+          </tr>
+          <tr>
+            <td>Major Industries</td>
+            <td>Tourism, fishing, agriculture</td>
+          </tr>
+          <tr>
+            <td>Independence</td>
+            <td>July 26, 1965</td>
+          </tr>
+      
+
+
+
+        </table>
+      </div>
+    </div>
+    <div class="col-md-5">
+      <br><br>
+      <h4 style="color: rgb(168, 6, 6);">Details of Tour</h4>
+      
+        <form action="/maldivespdf" method="POST">
+          <input type="hidden" name="name" value="maldives PDF">
+          <label for="">To know more about the tour</label>
+          <button type="submit" name="maldives_btn" class="btn btn-link">Click Here</button>
+        </form>
+
+      <table>
+        <tr>
+          <th>SUBJECT</th>
+          <th>INFORMATION</th>
+        </tr>
+        
+        <tr>
+          <td>Duration</td>
+          <td>04DAYS - 03NIGHTS</td>
+        </tr>
+        <tr>
+          <td>Food</td>
+          <td>All meals included in the package</td>
+        </tr>
+        <tr>
+          <td>Tour Cost Includes</td>
+          <td>
+            <ol>
+              <li>Air ticket from Onward and Return by Economy Class </li>
+              <li> Airport Transfers by Speed boat</li>
+              <li>3Nights’ Accommodation at below mentioned hote</li>
+              <li>Meal plan as per itinerary</li>
+              <li>Travel Insurance </li>
+              
+              
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>Tour Cost Does Not Include</td>
+          <td>
+            <ol>
+              <li>Personal Expenses
+              </li>
+              <li>Any services not mentioned under Inclusions</li>
+              <li>Water Sports Activities / Entrance Fees/ Boat Rise/ Ferry Ride etc</li>
+              <li>Any Supplement charges / Mandatory Gala</li>
+              <li>dinner charges has to be paid by the Guest</li>
+              <li>Airport Taxes at Male Airport</li>
+              <li>Optional cost</li>
+            <li>All Taxes applicable</li>
+            </ol>
+          </td>
+        </tr>
+        
+      </table>
+      <p>For any queries contact us: <a href="{{ url_for('contact') }}">Click here</a></p>
+      <div style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+        <p style="text-align: center; font-weight: bold; color:black;">
+          Gallery of Maldives
+        </p>
+        <!-- ------------------------------------------------------------------------------------------------------------ -->
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/MALDVIES PIC 4.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/MALDVIES PIC 3.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div><br>
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/MALDVIES PIC 5.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/MALDVIES PIC 1.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+  <br><br>
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">
+            Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+
+            At Gateway World Tour, we believe that travel is not just about visiting new places;
+            it's about embarking on transformative journeys that enrich your soul, broaden your
+            horizons, and create lifelong memories. </p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

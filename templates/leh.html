@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gateway World Tours | Leh Ladhak</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- <link rel="icon" type="image/x-icon" href="D:\Gateway\static\images\LOGO.ico"> -->
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='images/LOGO.ico') }}">
+  <!-- Custom CSS -->
+  <!-- <link rel="stylesheet" href="style.css"> -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    table {
+      width: 100%;
+      /* border-collapse: collapse; */
+      border: 1px solid black;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      /* text-align: left; */
+      border: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #f2f2f2;  
+    }
+
+    @media screen and (max-width: 600px) {
+      table {
+        font-size: 10px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="{{ url_for('home') }}">
+      <img src="{{ url_for('static', filename='images/logo2.png') }}" width="200" height="130"
+        class="d-inline-block align-top" alt="">
+
+    </a>
+    <!-- <a class="navbar-brand" href="#">Gateway World Tour</a> -->
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('home') }}" id="id">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('about') }}" id="id">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('tours') }}" id="id">TOURS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for('contact') }}" id="id">CONTACT</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <br>
+
+
+  <div class="row">
+    <div class="col-md-7">
+      <div class="container">
+        <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(168, 6, 6);">Leh Ladhak Tour</h2><br>
+        <p>Leh Ladakh is a region located in the northernmost part of India, nestled within the state of Jammu 
+            and Kashmir. Known for its breathtaking natural beauty and unique cultural heritage, Leh Ladakh 
+            is a popular destination for travelers and adventure enthusiasts alike.</p>
+
+        <p>The region is characterized by its stunning landscapes, including majestic snow-capped mountains, 
+            high-altitude deserts, serene lakes, and picturesque valleys. Leh, the main town in the region, 
+            serves as the gateway to this remote and awe-inspiring destination.</p>
+
+            <p>Ladakh's rich culture is a blend of Tibetan and Indian influences, evident in its monasteries, 
+                traditional festivals, and unique cuisine. The area is home to several ancient Buddhist
+                 monasteries, perched on hilltops, that add to the spiritual allure of the region</p>
+
+      </div>
+
+
+      <div class="slideshow-container" style="width:500px;height: 300px;">
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/LEH 1.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >BAKU</h1> -->
+            <!-- <h2>Capital of Azerbaijan</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/LEH LADHAK.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >AUSTRALIA</h1> -->
+            <!-- <h2>Country in Oceania</h2> -->
+          </div>
+        </div>
+
+        <div class="mySlides fade">
+          <div class="numbertext"></div>
+          <img src="{{ url_for('static', filename='images/LEH - 3.jpg') }}" style="width:500px;height: 300px;">
+          <div class="text" style="font-weight: bold; color: white; text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+            <!-- <h1 >MACAU</h1> -->
+            <!-- <h2>Special administrative regions of China -->
+            <!-- </h2> -->
+          </div>
+        </div>
+
+      </div>
+      <br>
+
+      <div style="text-align:center">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          slideIndex++;
+          if (slideIndex > slides.length) { slideIndex = 1 }
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].className += " active";
+          setTimeout(showSlides, 2000); // Change image every 2 seconds
+        }
+      </script>
+      <br>
+      <div class="container">
+        <h4 style="color: rgb(168, 6, 6);">Facts About Leh Ladhak</h4>
+        <table>
+          <tr>
+            <th>FACT</th>
+            <th>DESCRIPTION</th>
+
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td>Northernmost region of India, within Jammu and Kashmir state</td>
+          </tr>
+          <tr>
+            <td>Altitude Range</td>
+            <td>Approximately 9,800 to 25,170 feet (2,990 to 7,672 meters)</td>
+          </tr>
+          <tr>
+            <td>Main Town</td>
+            <td>	Leh</td>
+          </tr>
+          <tr>
+            <td>Landscapes</td>
+            <td>Snow-capped mountains, high-altitude deserts, valleys, and lakes</td>
+          </tr>
+
+          <tr>
+            <td>Culture</td>
+            <td>Influenced by Tibetan and Indian traditions</td>
+          </tr>
+          <tr>
+            <td>Religion</td>
+            <td>Predominantly Buddhist, with several ancient monasteries</td>
+          </tr>
+          <tr>
+            <td>Festivals</td>
+            <td> Celebrates traditional Buddhist festivals and Ladakhi cultural events</td>
+          </tr>
+          <tr>
+            <td>Adventure Activities</td>
+            <td>Trekking, mountain biking, river rafting, motorcycling</td>
+          </tr>
+          <tr>
+            <td>Main Attraction</td>
+            <td>Pangong Lake - a stunning high-altitude lake</td>
+          </tr>
+          <tr>
+            <td>Road Access</td>
+            <td>Connected by high-altitude mountain roads (e.g., Manali-Leh Highway)</td>
+          </tr>
+          <tr>
+            <td>Conservation</td>
+            <td>Ecologically sensitive region; efforts to preserve its environment</td>
+          </tr>
+      
+
+
+
+        </table>
+      </div>
+    </div>
+    <div class="col-md-5">
+      <br><br>
+      <h4 style="color: rgb(168, 6, 6);">Details of Tour</h4>
+      
+        <form action="/lehpdf" method="POST">
+          <input type="hidden" name="name" value="baku PDF">
+          <label for="">To know more about the tour</label>
+          <button type="submit" name="leh_btn" class="btn btn-link">Click Here</button>
+        </form>
+
+      <table>
+        <tr>
+          <th>SUBJECT</th>
+          <th>INFORMATION</th>
+        </tr>
+        <!-- <tr>
+          <td>Places to be coverd in Bali</td>
+          <td>kintamani </td>
+        </tr> -->
+        <tr>
+          <td>Duration</td>
+          <td>06 NIGHTS – 07 DAYS</td>
+        </tr>
+        <tr>
+          <td>Food</td>
+          <td>All meals included in the package</td>
+        </tr>
+        <tr>
+          <td>Tour Cost Includes</td>
+          <td>
+            <ol>
+               <li> Accommodation on 04 Dbl +03 Ext Bed sharing basis as per package selected. </li>
+               <li> Accommodation for 5 pax on 02 Dbl +01 Ext Bed sharing basis as per package selected. </li>
+               <li> Meal Plan MAP (Breakfast and Dinner) as per tour plan.</li>
+               <li> To & Fro Ex Leh Airport Transfers (For Ex Leh Packages only)</li>
+               <li> All transfer/sightseeing as per itinerary (point to point) by using 02 AC Innova Crysta.</li>
+                <li>01 Oxygen Cylinder in the vehicle for visit to Nubra, Pangong Lake visits only.</li>
+               <li> Daily 01 mineral water bottle, juice and snacks during the sightseeing</li>
+               <li> Innerline permit / Environmental permit, Ladakh Entry Fees, Wild Life Fees & Red Cross society fee.</li>
+                <li>All Monument / Museum Entrances is included.</li>
+              
+            </ol>
+          </td>
+        </tr>
+        <tr>
+          <td>Tour Cost Does Not Include</td>
+          <td>
+            <ol>
+                <li>Any airfare.</li>
+               <li> Transportation is included for 4 pax </li>
+               <li> Any Kind of Personal Expenses or Optional Tours / Extra Meals Ordered</li>
+               <li> Rafting & Camel ride. </li>
+               <li> Services of local tour guide.</li>
+               <li> Anything not specifically mentioned under the head “Prices included”. </li>
+               <li> Tips, Insurance, Laundry, Phone Calls.</li>
+               <li> Any Kind of Drinks (Alcoholic, Mineral, Aerated)</li>
+               <li> Cost incidental to any change in the itinerary/ stay on account of flight cancellation due to bad weather, </li>
+               <li> ill health, roadblocks and/or any factors beyond our control.</li>
+               <li> Applicable 5% GST</li>
+            </ol>
+          </td>
+        </tr>
+        
+      </table>
+      <p>For any queries contact us: <a href="{{ url_for('contact') }}">Click here</a></p>
+      <div style="border: 1px solid #ccc; display: inline-block; padding: 10px; box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);">
+        <p style="text-align: center; font-weight: bold; color:black;">
+          Gallery of Leh Ladhak
+        </p>
+        <!-- ------------------------------------------------------------------------------------------------------------ -->
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/LEH - 2 .jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/LEH - 3.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div><br>
+        <div class="row">
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/LEH LADHAK.jpg') }}" alt="Image 1" class="img-fluid">
+          </div>
+          <div class="col-6">
+            <img src="{{ url_for('static', filename='images/LEH 1.jpg') }}" alt="Image 2" class="img-fluid">
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+
+  <br><br>
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Enquiry</p>
+          <a href="{{ url_for('about') }}" style="color: white;">About Us</a><br>
+          <a href="{{ url_for('contact') }}" style="color: white;">Contact Us</a>
+
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">Contact</p>
+          <p style="color: white;">Mobile : +91 1234567890 <br>
+            location : Jayanagar Bangalore <br>
+            Email : gatewayworldtour23@gmail.com</p>
+          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>&nbsp;&nbsp;
+          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>&nbsp;&nbsp;
+        </div>
+        <div class="col-md-4">
+          <p style="color: gray; font-weight: bold;">About</p>
+          <p style="color: white;">
+            Welcome to Gateway World Tour - Your Passport to Unforgettable Adventures!
+
+            At Gateway World Tour, we believe that travel is not just about visiting new places;
+            it's about embarking on transformative journeys that enrich your soul, broaden your
+            horizons, and create lifelong memories. </p>
+        </div>
+      </div>
+      <br>
+      <p style="color: white; text-align: center;">&copy; 2023 Gateway World Tour. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
